@@ -1,0 +1,3 @@
+function notifyMe() {
+    alert("Thanks for your interest! We'll let you know when CampusPerks launches.");
+}
